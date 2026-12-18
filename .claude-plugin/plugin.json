@@ -1,0 +1,10 @@
+{
+  "name": "branch-manager",
+  "version": "0.1.0",
+  "description": "Claude가 보호 브랜치를 지키며 작업 브랜치를 만들고, 체크리스트가 끝나면 부모 브랜치 병합이나 PR로 마무리를 제안하는 플러그인",
+  "author": { "name": "JeonggilAhn" },
+  "homepage": "https://github.com/JeonggilAhn/branch-manager",
+  "repository": "https://github.com/JeonggilAhn/branch-manager",
+  "license": "MIT",
+  "keywords": ["git", "branch", "workflow", "hooks", "pull-request"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "branch-manager",
+  "description": "Claude Code 브랜치 수명주기 관리 플러그인",
+  "owner": {
+    "name": "JeonggilAhn"
+  },
+  "plugins": [
+    {
+      "name": "branch-manager",
+      "source": "./",
+      "description": "보호 브랜치 수정 차단 + 작업 브랜치·체크리스트 관리 + 완료 시 병합/PR 제안"
+    }
+  ]
+}
